@@ -1,0 +1,8 @@
+{
+  "name": "Siment.ai-v2",
+  "description": "Simulateur d'entretien d'embauche propulsé par l'IA. Entraînez-vous avec des avatars réalistes et recevez des feedbacks détaillés.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
